@@ -1,32 +1,8 @@
-
-
-Agenda for Team Dudes for {Date}:
-- Acknowledgements
-  - Cooper did great work on SRS!
-  - Micheal did great work on SRS and mockups!
-  - Braden did great work on Product backlog!
-  - matthew did great work on Sprint backlog and SRS!
-  - patrick did great work getting the site up and running!
-
-- Task Review:
-  - Xander: revisions on story points
-  - Patrick: site skeleton
-  - Micheal: mockups and srs
-  - Matthew: SRS and sprint backlog
-  - Cooper: SRS
-  - Braden: product backlog and srs
-
-- Task Assignnments:
-  - Xander: still have to do revisions for project document and sprint review
-  - Patrick: Upload the site to the github and update the readme with installation and build instructions
-  - Micheal: DONE!
-  - Matthew: Sprint backlog is not in the github
-  - Cooper: DONE
-  - Braden: Done
-  - All: peer review
-
-  - assignment 2 is super easy!
-
-  - questions I have for you about the sprint review (mostly patrick)
-
-- Going Forward
+We, team dudes, agree to the following:
+1) communicate using discord, and share all documents in the github
+2) respond to messages posted in the chat within 24 hours
+3) Director will post agenda 24 hours before the meeting, with a ping
+4) Agree to notify the group if they are going to be absent from a meeting in advance
+5) communicate any issues you are having in advance
+6) Director will respond in a timely manner between the hours of 8am and 8pm
+7) Director will take meeting notes.
