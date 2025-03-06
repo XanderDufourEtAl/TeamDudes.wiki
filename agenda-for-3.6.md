@@ -23,7 +23,7 @@ Agenda for Team Dudes for {Date}:
   - Matthew: Sprint backlog is not in the github
   - Cooper: DONE
   - Braden: Done
-  - All: peer review, please make an issue for what you were assigned and resolve it.
+  - All: peer review, please make an issue for what you were assigned and resolve it (I will do this in the future), Peer review!
 
   - assignment 2 is super easy!
 
