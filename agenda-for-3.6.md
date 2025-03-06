@@ -18,12 +18,12 @@ Agenda for Team Dudes for {Date}:
 
 - Task Assignnments:
   - Xander: still have to do revisions for project document and sprint review
-  - Patrick: Upload the site to the github and update the readme with installation and build instructions
+  - Patrick: update the readme with installation and build instructions
   - Micheal: DONE!
   - Matthew: Sprint backlog is not in the github
   - Cooper: DONE
   - Braden: Done
-  - All: peer review
+  - All: peer review, please make an issue for what you were assigned and resolve it.
 
   - assignment 2 is super easy!
 
