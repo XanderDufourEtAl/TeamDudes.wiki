@@ -1,17 +1,17 @@
-*Task Assignnments:
+* Task Assignnments:
 
-**Xander: sprint review && video walkthrough
+* Xander: sprint review && video walkthrough
 
-**Patrick: Develop tests
+* Patrick: Develop tests
 
-**Micheal: Domain model && Use case revisions
+* Micheal: Domain model && Use case revisions
+ 
+* Matthew: Api integration && sprint backlog
 
-**Matthew: Api integration && sprint backlog
+* Cooper: SRS revisions && Domain model
 
-**Cooper: SRS revisions && Domain model
+* Braden: login feature && architecture revisions
 
-**Braden: login feature && architecture revisions
+* Domain model work time
 
-*Domain model work time
-
-*Going Forward
+* Going Forward
