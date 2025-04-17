@@ -7,9 +7,9 @@ Task Review:
 Task Assignnments:
 
 Xander: Sprint review, issues, revisions to deliverable 2
-Patrick: user Database 
+Patrick: more tests, widget/homepage
 Micheal: Detailed design model
-Matthew: Sprint backlog Api extension
-Cooper: SRS Revisions, data display/basic widget
-Braden: product backlog, login feature (once database)
+Matthew: Sprint backlog Api extension with live scores
+Cooper: SRS Revisions, update domain model,
+Braden: product backlog, login feature (database)
 Going Forward
